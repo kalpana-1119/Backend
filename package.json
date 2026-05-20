@@ -1,0 +1,19 @@
+{
+  "name": "project_backend",
+  "version": "1.0.0",
+  "description": "My first backend project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "backend",
+    "project"
+  ],
+  "author": "Kalpana Pulipati",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "3.8.3"
+  }
+}
